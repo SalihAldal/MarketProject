@@ -1,7 +1,11 @@
 # MarketProject
 
+## Kısa Açıklama
 Modern ve sade arayüzlü alışveriş listesi uygulaması. Ekle, güncelle, sil ve
 tamamlananları tikleyerek üstünü çiz.
+
+## Kullanılan Flutter Sürümü
+Bu proje Flutter ile değil, React + Vite ile geliştirildi.
 
 ## Özellikler
 - Ürün ekleme / güncelleme / silme
@@ -9,13 +13,9 @@ tamamlananları tikleyerek üstünü çiz.
 - Filtreleme ve arama
 - Responsive, modern UI
 
-## Kurulum
+## Çalıştırma Adımları
 ```bash
 npm install
-```
-
-## Çalıştırma
-```bash
 npm run dev
 ```
 
